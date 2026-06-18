@@ -8,3 +8,5 @@ __pycache__/
 logs/
 data/releases/*
 !data/releases/.gitkeep
+!data/releases/sample-2026-06-18/
+!data/releases/sample-2026-06-18/*.html
